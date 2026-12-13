@@ -1,0 +1,38 @@
+{
+  "nombre": "Nombre de la marca",
+  "dominio": "https://www.ejemplo.com",
+  "idioma": "es",
+  "region": "ES",
+  "descripcion": "Frase corta que explica qué hace el negocio y para quién.",
+  "tipo_schema": "LocalBusiness",
+  "color_marca": "#1f3a34",
+  "color_acento": "#c8a96a",
+  "logo": "/img/logo.svg",
+  "imagen_social": "/img/social.png",
+  "whatsapp": "34600000000",
+  "whatsapp_mensaje": "Hola, quiero información",
+  "telefono": "+34 600 000 000",
+  "email": "hola@ejemplo.com",
+  "direccion": {
+    "calle": "Calle Ejemplo 1",
+    "ciudad": "Madrid",
+    "cp": "28001",
+    "provincia": "Madrid",
+    "pais": "ES"
+  },
+  "coordenadas": { "lat": 40.4168, "lng": -3.7038 },
+  "horario": ["Mo-Fr 10:00-20:00", "Sa 10:00-14:00"],
+  "redes": [
+    "https://www.instagram.com/ejemplo"
+  ],
+  "menu": [
+    { "texto": "Inicio", "url": "/" },
+    { "texto": "Servicios", "url": "/servicios/" },
+    { "texto": "Contacto", "url": "/contacto/" }
+  ],
+  "legal": [
+    { "texto": "Aviso legal", "url": "/aviso-legal/" },
+    { "texto": "Privacidad", "url": "/privacidad/" }
+  ],
+  "analitica_ga4": ""
+}
